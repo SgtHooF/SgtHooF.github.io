@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- head definitions go here -->
+		<!-- This will show as the tab name, not in the page as text -->
+		<title>Home</title>
+		
+		<!-- CSS style can go here -->
+		<link rel="stylesheet" href="style.css">
+		<link rel="icon" type="image/x-icon" href="icons/fav.ico">
+		<style>
+			body {
+				background-image: url("backgrounds/egypt.png");
+			}
+			
+			.example1 div{position:relative;}/* set stacking context -*/
+			.example1 div span{
+				top:-999em;/* hide message initially*/
+				position:absolute;
+			
+				left:-70px;
+			}
+			.example1 div:hover{visibility:visible}/* ie bug needed to make span show*/
+			.example1 div:hover span{top:-200px;}/* show image on hover*/
+
+		</style>
+    </head>
+
+    <body>
+
+		<!--Container for the entire page, to keep it all sized and centered in the web broswer-->
+		<div style="max-width: 1050px; width: 1050px; margin: auto;">
+
+        	<!--Container for the top bar at the top of the page-->
+			<header style="width: 1020px; height: 150px; float: center; border: 2px solid rgb(132, 129, 111); background-color: hsla(46, 47%, 73%, 0.844); outline-style: ridge; margin: 5px; border-radius: 5px; padding: 8px;">				
+				<!--Keep the title text on the left-->
+				<div style="float: left;">
+					<h1>UNDER CONSTRUCTION</h1>
+					<h3>A site for usefull things, <i>eventually</i></h3>
+				</div>
+				<!--Keep the self portrait on the right-->
+				<div style="float: right;">
+					<img src="icons/gobbo.png" style="width:150px;height:150px;" title="Self image is important.">
+				</div>
+			</header>
+			
+			<!--Container to hold the page, to line up everything below the title bar-->
+			<div style="width: 1050px; float: center;">
+			
+				<!--Container for the 'content' of the page, kept to the left so that the nav bar can remain right-->
+				<div style="width: 790px; height: auto; float: left; border: 2px solid rgb(132, 129, 111); background-color: hsla(46, 47%, 73%, 0.844); outline-style: ridge; margin: 5px; border-radius: 5px; padding: 8px;">
+					<p>Game Shelf?</p>
+						
+					
+					
+					<!--Game Spine-->
+					<div class="example1" style="float: left; z-index: 1;">
+						<div>
+							<img src="spines/AceCombat2.jpg" title="Ace Combat 2 (PAL)" style="width:35px; height:370px; border: 2px solid rgb(132, 129, 111); outline-style: ridge;">
+							<span style="z-index: 2;"> <img src="boxart/AceCombat2(PAL).jpg" style="width:250px; height:250px; border: 2px solid rgb(132, 129, 111); outline-style: ridge;"> </span>
+						</div>
+					</div>
+					
+					<!--Game Spine-->
+					<div class="example1" style="float: left; z-index: 1;">
+						<div>
+							<img src="spines/ApeEscape.jpg" title="Ape Escape (PAL)" style="width:35px; height:370px; border: 2px solid rgb(132, 129, 111); outline-style: ridge;">
+							<span style="z-index: 2;"> <img src="boxart/ApeEscape(PAL).jpg" style="width:250px; height:250px; border: 2px solid rgb(132, 129, 111); outline-style: ridge;"> </span>
+						</div>
+					</div>
+					
+					<!--Game Spine-->
+					<div style="float: left; z-index: 1;">
+						<img src="spines/BustAMove3DX.jpg" title="Bust A Move 3DX (PAL)" style="width:35px; height:370px; border: 2px solid rgb(132, 129, 111); outline-style: ridge;">
+					</div>
+					
+
+					
+
+					
+					
+					
+					
+				</div>
+
+				<!--Container for the navbar on the right-->
+				<div style="width: 200px; height: auto; float: right; border: 2px solid rgb(132, 129, 111); background-color: hsla(46, 47%, 73%, 0.844); outline-style: ridge; margin: 5px; border-radius: 5px; padding: 8px;">
+					<!--Container for a list of items, i know it says table, shush you-->
+					<table>
+						<tr>
+							<td><img src="icons/fav.ico" style="width: 32px; height: 32px;"></td>
+							<td><a href="index.html">Home.</a></td>
+						</tr>
+						<tr>
+							<td><img src="icons/directory.png" style="width: 32px; height: 32px;"></td>
+							<td><a href="index.html">Archive.</a></td>
+						</tr>
+					</table>
+				</div>
+
+				
+			</div>
+
+		</div>
+
+    </body>
+</html>
